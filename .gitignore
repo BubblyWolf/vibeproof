@@ -1,0 +1,9 @@
+node_modules
+dist
+.vibeproof
+coverage
+*.log
+.DS_Store
+.env*
+# internal planning (not for public repo)
+PLAN.md

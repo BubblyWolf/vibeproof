@@ -1,0 +1,40 @@
+{
+  "name": "vibeproof",
+  "version": "0.1.0",
+  "description": "Understand your vibe-coded app, and get told the moment AI breaks it.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Chitranjan Jegadeesan",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/BubblyWolf/vibeproof.git"
+  },
+  "bin": {
+    "vibeproof": "dist/cli.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/cli.ts",
+    "start": "node dist/cli.js",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "commander": "^12",
+    "fast-glob": "^3.3",
+    "typescript": "^5.5"
+  },
+  "devDependencies": {
+    "tsx": "^4",
+    "vitest": "^2",
+    "@types/node": "^20"
+  },
+  "files": [
+    "dist"
+  ]
+}

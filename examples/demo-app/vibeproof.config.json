@@ -1,0 +1,11 @@
+{
+  "include": ["src/**/*.mjs"],
+  "baseline": {
+    "functions": [
+      { "module": "src/pricing.mjs", "export": "subtotal", "cases": [[[{"price":10,"qty":2},{"price":5,"qty":1}]]] },
+      { "module": "src/pricing.mjs", "export": "total", "cases": [[[{"price":10,"qty":2}], "SAVE10"]] },
+      { "module": "src/pricing.mjs", "export": "tax", "cases": [[100]] }
+    ],
+    "ignore": []
+  }
+}
